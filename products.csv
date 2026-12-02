@@ -1,0 +1,32 @@
+product_id,product_name,category
+1,Milk 500ml,Dairy
+2,Curd 400g,Dairy
+3,Paneer 200g,Dairy
+4,Butter 100g,Dairy
+5,Bread,Bakery
+6,Pav,Bakery
+7,Cake Slice,Bakery
+8,Tomato 1kg,Fresh
+9,Onion 1kg,Fresh
+10,Banana,Fresh
+11,Coriander,Fresh
+12,Curry Leaves,Fresh
+13,Ice Cream Tub,Frozen
+14,Frozen Peas,Frozen
+15,Ice Cubes,Frozen
+16,Chips,Snacks
+17,Biscuits,Snacks
+18,Namkeen,Snacks
+19,Chocolate,Snacks
+20,Cola 750ml,Beverages
+21,Packaged Water,Beverages
+22,Energy Drink,Beverages
+23,Cold Coffee,Beverages
+24,Eggs (6),Staples
+25,Atta 1kg,Staples
+26,Rice 1kg,Staples
+27,Oil 1L,Staples
+28,Sugar 1kg,Staples
+29,Shampoo,Personal Care
+30,Toothpaste,Personal Care
+31,Soap,Personal Care
